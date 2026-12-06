@@ -1,0 +1,51 @@
+Company Name,Domain,Authority Score,Referring Domains,Vendor Used,Vendor Stack Count,AI Vendors Used,Source
+Zendesk,zendesk.com,83,95250,"Amazon Web Services, Datadog",35,"Anthropic, Baseten, Cartesia, Deepgram, ElevenLabs, Fireworks AI, Groq, Mistral AI",https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy
+Matterport,matterport.com,80,61212,"Amazon Web Services, Datadog",13,,https://matterport.com/legal/matterport-subprocessors
+Hootsuite,hootsuite.com,77,43595,"Amazon Web Services, Datadog",12,,https://www.hootsuite.com/legal/subprocessor-list
+Zapier,zapier.com,75,33195,"Amazon Web Services, Datadog",35,"Anthropic, Baseten, Fireworks AI, OpenAI",https://zapier.com/legal/subprocessors
+Figma,figma.com,75,31342,"Amazon Web Services, Datadog",26,OpenAI,https://www.figma.com/sub-processors/
+Sprout Social,sproutsocial.com,74,26055,"Amazon Web Services, Datadog",21,OpenAI,https://sproutsocial.com/de/legal/subprocessors/
+Cloudinary,cloudinary.com,73,25510,"Amazon Web Services, Datadog",21,OpenAI,https://cloudinary.com/trust/subprocessors
+monday.com Legal Portal,monday.com,73,24721,"Amazon Web Services, Datadog",27,"Anthropic, ElevenLabs, LangChain",https://monday.com/l/privacy/sub-processors-subsidiaries-support/
+BCG Global,bcg.com,73,24714,"Amazon Web Services, Datadog",42,"Anthropic, OpenAI",https://www.bcg.com/about/third-party-sub-processors
+Twilio,twilio.com,72,20596,"Amazon Web Services, Datadog",28,"Anthropic, Deepgram, ElevenLabs, OpenAI",https://www.twilio.com/en-us/legal/sub-processors
+Twilio,twilio.com,72,20596,"Amazon Web Services, Datadog",32,"Anthropic, Deepgram, ElevenLabs, OpenAI",https://www.twilio.com/en-us/legal/sub-processors
+PyPI,pypi.org,72,20211,"Amazon Web Services, Datadog",13,Anthropic,https://pypi.org/project/subprocessor/
+Xero,xero.com,71,19140,"Amazon Web Services, Datadog",24,"Anthropic, OpenAI",https://www.xero.com/ca/legal/xero-subprocessors/
+Givebutter,givebutter.com,71,18956,"Amazon Web Services, Datadog",40,"Anthropic, Braintrust, OpenAI",https://trust.givebutter.com/subprocessors
+Smartsheet,smartsheet.com,71,17978,"Amazon Web Services, Datadog",28,,https://jp.smartsheet.com/legal/subprocessors
+Perplexity AI,perplexity.ai,71,17373,"Amazon Web Services, Datadog",22,"Anthropic, ElevenLabs, OpenAI, xAI",https://trust.perplexity.ai/subprocessors
+Workable,workable.com,71,17010,"Amazon Web Services, Datadog",25,"Deepgram, LangChain, OpenAI",https://www.workable.com/subprocessors
+ClickUp,clickup.com,70,16210,"Amazon Web Services, Datadog",53,"Anthropic, AssemblyAI, Baseten, Google Vertex AI, OpenAI",https://clickup.com/terms/dpa/subprocessors
+Check Point Software,checkpoint.com,70,15880,"Amazon Web Services, Datadog",65,"Anthropic, OpenAI, OpenRouter, xAI",https://www.checkpoint.com/sub-processors-list/
+Luxury Presence,luxurypresence.com,69,14637,"Amazon Web Services, Datadog",13,"Anthropic, Google Gemini",https://www.luxurypresence.com/legal/subprocessors/
+Fresha,fresha.com,69,13256,"Amazon Web Services, Datadog",25,"Anthropic, OpenAI",https://terms.fresha.com/sub-processors
+Lightspeed,lightspeedhq.com,68,12570,"Amazon Web Services, Datadog",42,,https://www.lightspeedhq.com/legal/subprocessors/
+HackerOne,hackerone.com,68,11881,"Amazon Web Services, Datadog",30,"Anthropic, OpenAI",https://www.hackerone.com/terms/subprocessors
+NationBuilder,nationbuilder.com,68,11755,"Amazon Web Services, Datadog",9,,https://nationbuilder.com/subprocessors
+Okta,okta.com,67,9867,"Amazon Web Services, Datadog",15,,https://www.okta.com/legal/trustandcompliance/subprocessors/
+Help Scout,helpscout.com,66,9091,"Amazon Web Services, Datadog",20,"Anthropic, OpenAI",https://www.helpscout.com/company/legal/sub-processors/
+Articulate,articulate.com,65,8452,"Amazon Web Services, Datadog",19,"ElevenLabs, OpenAI",https://www.articulate.com/trust/gdpr/subprocessors/
+chainalysis.com,chainalysis.com,64,7397,"Amazon Web Services, Datadog",11,,https://trust.chainalysis.com/subprocessors
+Brightcove,brightcove.com,64,7344,"Amazon Web Services, Datadog",32,"Anthropic, ElevenLabs, OpenAI",https://www.brightcove.com/legal/services-subprocessors
+DataCamp,datacamp.com,64,6554,"Amazon Web Services, Datadog",27,"Anthropic, Braintrust, ElevenLabs, LangChain, OpenAI",https://trust.datacamp.com/subprocessors
+Whova,whova.com,64,6507,"Amazon Web Services, Datadog",33,"Google Gemini, OpenAI",https://whova.com/resources/whova-subprocessors/
+Writesonic,writesonic.com,63,6439,"Amazon Web Services, Datadog",40,"Anthropic, Cohere, ElevenLabs, OpenAI, OpenRouter",https://writesonic.com/legal/dpa
+Bitwarden,bitwarden.com,63,6166,"Amazon Web Services, Datadog",17,,https://bitwarden.com/help/subprocessors/
+Apptegy,apptegy.com,63,6133,"Amazon Web Services, Datadog",20,OpenAI,https://trust.apptegy.com/subprocessors
+Jobber,getjobber.com,63,6104,"Amazon Web Services, Datadog",85,"Anthropic, OpenAI",https://www.getjobber.com/subprocessors/
+Clever,clever.com,63,6024,"Amazon Web Services, Datadog",15,Anthropic,https://www.clever.com/trust/subprocessors
+GlossGenius,glossgenius.com,63,5984,"Amazon Web Services, Datadog",30,"Anthropic, Braintrust, ElevenLabs, OpenAI",https://glossgenius.com/legal/subprocessors
+Algolia,algolia.com,62,5407,"Amazon Web Services, Datadog",15,"Anthropic, OpenAI",https://www.algolia.com/policies/infrastructure-and-sub-processors
+Discovery Education,discoveryeducation.com,62,5390,"Amazon Web Services, Datadog",22,,https://www.discoveryeducation.com/uk/subprocessors/
+Discovery Education,discoveryeducation.com,62,5390,"Amazon Web Services, Datadog",36,,https://www.discoveryeducation.com/uk/subprocessors/
+Rapid7,rapid7.com,61,4866,"Amazon Web Services, Datadog",42,"Anthropic, OpenAI",https://www.rapid7.com/legal/subprocessors/
+Tenable®,tenable.com,61,4825,"Amazon Web Services, Datadog",23,Anthropic,https://www.tenable.com/gdpr-alignment/third-party-data-sub-processors
+Silverchair,silverchair.com,61,4774,"Amazon Web Services, Datadog",37,"Anthropic, OpenAI",https://www.silverchair.com/legal/subprocessors/
+ZF Products,zf.com,61,4684,"Amazon Web Services, Datadog",26,,https://www.zf.com/products/en/cv/emea/fleet/get_in_touch/subprocessors.html
+"Sovrn, Inc.",sovrn.com,61,4671,"Amazon Web Services, Datadog",13,,https://www.sovrn.com/legal/subprocessors/
+Fillout,fillout.com,61,4636,"Amazon Web Services, Datadog",22,"Anthropic, OpenAI",https://www.fillout.com/help/subprocessors
+Dubsado,dubsado.com,61,4537,"Amazon Web Services, Datadog",23,Anthropic,https://www.dubsado.com/legal/sub-processors
+ParentSquare,parentsquare.com,61,4430,"Amazon Web Services, Datadog",39,,https://trust.parentsquare.com/subprocessors
+Picsart API Platform,picsart.com,61,4311,"Amazon Web Services, Datadog",31,"Anthropic, ElevenLabs, Google Gemini, OpenAI, xAI",https://picsart.com/api-platform/trust/subprocessors
+Mighty Networks,mightynetworks.com,60,3897,"Amazon Web Services, Datadog",32,"Anthropic, OpenAI",https://trust.mightynetworks.com/subprocessors
